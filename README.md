@@ -1,5 +1,9 @@
 # Asser_ROS2_Assignment2
-ROS2 assignment 2 by Asser Maged, Osama Mohamed & Youssef Mahmoud
+ROS2 assignment 2  
+
+    Asser Maged - 9478
+    Osama Mohammed - 9686
+    Youssef Mahmoud - 9385
 
 1- Build the workspace:
 ```bash
